@@ -11,3 +11,4 @@ Some questions seen (and yet to be answered):
    In case: Creating multiple orderers and having a random selection of one of orderer by the client
    Would it mitigate the problem?
 7. what is difference of anchor peer and leader peer ?  
+8. I want to communicate block chain communication with two block chain frame work like hyper ledger fabric &  Corda R3. Is there any probable solution for communicating between two framework? 
