@@ -5,3 +5,9 @@ Some questions seen (and yet to be answered):
 1. What is the maximum size of a transaction in Fabric?
 2. Can a chaincode call another within a channel?
 3. https://stackoverflow.com/questions/48398049/how-to-make-sure-a-private-hyperledger-server-run-then-trusted-code
+4. Can I delete channel or unjoin peer from channel ?
+5. Is there any document detailing how to add a new organisation to an existing network? 
+6. the "orderer" is seen as issue in respect to confidential data. Can someone briefly tell me why?
+   In case: Creating multiple orderers and having a random selection of one of orderer by the client
+   Would it mitigate the problem?
+7. what is difference of anchor peer and leader peer ?  
