@@ -11,4 +11,8 @@ Some questions seen (and yet to be answered):
    In case: Creating multiple orderers and having a random selection of one of orderer by the client
    Would it mitigate the problem?
 7. what is difference of anchor peer and leader peer ?  
-8. I want to communicate block chain communication with two block chain frame work like hyper ledger fabric &  Corda R3. Is there any probable solution for communicating between two framework? 
+8. I want to communicate block chain communication with two block chain frame work like hyper ledger fabric &  Corda R3. Is there any probable solution for communicating between two framework?
+9. Unlike Ethereum or Bitcoin, they have many nodes, so the network is safe. but Hyperledger are permissioned distributed ledgers, does that mean less nodes in this network and less security? (#general, Feb 10)
+10. Especially in features such as the "channel" in Hyperledger Fabric, where only parties involved in a set of deals share a common ledger, isn't the ledger not really temper-proof? (#general, Feb 10) 
+11. Can someone explain how the data immutability in private channels is implemented in Fabric? How i can establish which ledger stores valid history of transactions, if one party has forged data on its peer? 
+(Feb 11, #f-q)
