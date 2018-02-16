@@ -16,4 +16,4 @@ Some questions seen (and yet to be answered):
 10. Especially in features such as the "channel" in Hyperledger Fabric, where only parties involved in a set of deals share a common ledger, isn't the ledger not really temper-proof? (#general, Feb 10) (Adarsh)
 11. Can someone explain how the data immutability in private channels is implemented in Fabric? How i can establish which ledger stores valid history of transactions, if one party has forged data on its peer? (Shreya)
 (Feb 11, #f-q)
-12. There is 'gas' in Ethereum and Bitcoin doesn't support loop at all, I am curious how does Hyperledger Fabric avoid infinite loop? (Already answered but the answer is not too precise)
+12. There is 'gas' in Ethereum and Bitcoin doesn't support loop at all, I am curious how does Hyperledger Fabric avoid infinite loop? (Already answered but the answer is not too precise https://stackoverflow.com/questions/48585852/how-does-hyperledger-fabric-avoid-infinite-loop)
